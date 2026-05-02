@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":384,"text":"Oh Jennifer - did you hear?"},{"start":3236,"text":"Mr. Esor is coming to our restaurant tomorrow!"},{"start":6080,"text":"- What? THE Mr. Esor - the most influential food critic that ever lived?"},{"start":11200,"text":"But, but… What are we going to do? Are we ready? "},{"start":14904,"text":"Will he like our menu and our food?"},{"start":17088,"text":"Oh, no - I just remembered - he is VEGAN!"},{"start":20448,"text":"- What is vegan?"},{"start":21812,"text":"- Oh man, we have a lot of work to do before tomorrow! "},{"start":24949,"text":"Keyla, I’m going to have to teach you all about a vegan diet and what food is ok for a vegan to eat. "},{"start":31012,"text":"Are you ready?"},{"start":32102,"text":"- Yes! I’m ready, let’s get to work!"}]}]};
+    window.globalLoadJsAsset('story_content/5c9lJVipmxU_transcripts.js', JSON.stringify(data));
+})();
